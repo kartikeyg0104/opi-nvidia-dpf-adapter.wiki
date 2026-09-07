@@ -1,0 +1,32 @@
+Welcome to the opi-nvidia-dpf-adapter wiki!
+
+# OPI → DPF translation adapter for the DPU Operator
+
+OPI LFX mentorship project. Building `opi-nvidia-dpf-adapter`, an NVIDIA companion
+operator that translates OPI objects (`DataProcessingUnit`, `ServiceFunctionChain`)
+into DPF objects (`DPUDevice`, `DPUFlavor`, `BFB`, `DPU`, `DPUService`), plus the
+upstream `opiproject/dpu-operator` API changes it needs.
+
+Work is logged week-wise to track progress.
+
+## Weekly updates
+
+- [Week 1](Week-1) — environment setup, repo prerequisites
+- [Week 2](Week-2) — Phase 0 half: adapter scaffold, mapping engine, mock VSP
+- [Week 3](Week-3) — Phase 0 complete: sysfs PCI serials, VSP gRPC, lab testing
+- [Week 4](Week-4) — Phase 1 complete: status mirroring, finalizers, SDK split, lab testing
+
+## Deep dives
+
+- [Mapping spec](Mapping-spec) — why the OPI→DPF mapping is data, not code
+
+## Upstream changes
+
+`ServiceFunctionChain` Helm chart source · vendored API refresh · bundle CRD sync ·
+SFC status subresource patch (`upstream-sfc-status.patch`)
+
+## Hardware
+
+NVIDIA BlueField on the OPI lab host · Go 1.24.6 · kind for local e2e
+
+_DOCA and OS versions to be filled in._
