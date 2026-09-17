@@ -15,6 +15,9 @@ Work is logged week-wise to track progress.
 - [Week 2](Week-2) — Phase 0 half: adapter scaffold, mapping engine, mock VSP
 - [Week 3](Week-3) — Phase 0 complete: sysfs PCI serials, VSP gRPC, lab testing
 - [Week 4](Week-4) — Phase 1 complete: status mirroring, finalizers, SDK split, lab testing
+- [Week 5](Week-5) — stabilization: Phase 0 and Phase 1 re-validated locally
+- [Week 6](Week-6) — Phase 2 planning: multi-vendor architecture, AMD Pensando chosen
+- [Week 7](Week-7) — Phase 1 live on DH2; Phase 2 mapping + multi-vendor conformance
 
 ## Deep dives
 
