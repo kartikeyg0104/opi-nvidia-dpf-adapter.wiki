@@ -18,6 +18,7 @@ Work is logged week-wise to track progress.
 - [Week 5](Week-5) — stabilization: Phase 0 and Phase 1 re-validated locally
 - [Week 6](Week-6) — Phase 2 planning: multi-vendor architecture, AMD Pensando chosen
 - [Week 7](Week-7) — Phase 1 live on DH2; Phase 2 mapping + multi-vendor conformance
+- [Week 8](Week-8) — Phase 2 core Go: multi-vendor PCI enumeration and vendor-aware annotations
 
 ## Deep dives
 
