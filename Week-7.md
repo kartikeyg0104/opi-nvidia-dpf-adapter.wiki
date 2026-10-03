@@ -56,7 +56,8 @@ a literal each make the suite fail, so the new coverage genuinely bites.
 
 **Lab (read-only)** — harvested the AMD host with `hack/fetch-amd-crds.sh`. Hardware
 confirmed against the lab docs: PowerEdge R650, Pensando DSC2 Elba, PCI `0x1dd8:0x1002`,
-serial `DSCEXAMPLE0001`, firmware `1.46.0-E-28`. Nothing installed or changed on the host.
+firmware `1.46.0-E-28`, serial read off VPD as expected. Nothing installed or changed
+on the host.
 
 ## Infrastructure fix
 

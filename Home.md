@@ -19,6 +19,8 @@ Work is logged week-wise to track progress.
 - [Week 6](Week-6) — Phase 2 planning: multi-vendor architecture, AMD Pensando chosen
 - [Week 7](Week-7) — Phase 1 live on DH2; Phase 2 mapping + multi-vendor conformance
 - [Week 8](Week-8) — Phase 2 core Go: multi-vendor PCI enumeration and vendor-aware annotations
+- [Week 9](Week-9) — architecture review: single-writer status model, vendor scaffold
+- [Week 10](Week-10) — version-skew reporting; all four conformance dimensions gated
 
 ## Deep dives
 
