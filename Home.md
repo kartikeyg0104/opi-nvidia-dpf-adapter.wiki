@@ -21,6 +21,7 @@ Work is logged week-wise to track progress.
 - [Week 8](Week-8) — Phase 2 core Go: multi-vendor PCI enumeration and vendor-aware annotations
 - [Week 9](Week-9) — architecture review: single-writer status model, vendor scaffold
 - [Week 10](Week-10) — version-skew reporting; all four conformance dimensions gated
+- [Week 11](Week-11) — ownership gate, RBAC generated from mappings, machine-readable spec
 
 ## Deep dives
 
