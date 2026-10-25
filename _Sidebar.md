@@ -15,7 +15,9 @@
 - [Week 9](Week-9)
 - [Week 10](Week-10)
 - [Week 11](Week-11)
+- [Week 12](Week-12)
 
 **Deep dives**
 
 - [Mapping spec](Mapping-spec)
+- [Lifecycle Manager](Lifecycle-Manager)

@@ -22,10 +22,12 @@ Work is logged week-wise to track progress.
 - [Week 9](Week-9) — architecture review: single-writer status model, vendor scaffold
 - [Week 10](Week-10) — version-skew reporting; all four conformance dimensions gated
 - [Week 11](Week-11) — ownership gate, RBAC generated from mappings, machine-readable spec
+- [Week 12](Week-12) — Lifecycle Manager: pin, claim, observe; no live Helm uninstall
 
 ## Deep dives
 
 - [Mapping spec](Mapping-spec) — why the OPI→DPF mapping is data, not code
+- [Lifecycle Manager](Lifecycle-Manager) — install/claim/observe, and who writes which condition
 
 ## Upstream changes
 
@@ -34,6 +36,4 @@ SFC status subresource patch (`upstream-sfc-status.patch`)
 
 ## Hardware
 
-NVIDIA BlueField on the OPI lab host · Go 1.24.6 · kind for local e2e
-
-_DOCA and OS versions to be filled in._
+NVIDIA BlueField on the OPI lab host · Go 1.26.10 · DPF v26.4.0 · kind for local e2e
